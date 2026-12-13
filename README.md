@@ -14,9 +14,15 @@ Zimbabwe
 
 ## About
 
-I’m a Zimbabwe-based software engineer and creative developer, currently awaiting the formal completion of my Software Engineering graduation. I completed my industrial attachment at **Codico Software Solutions** in October 2026.
+I’m a Zimbabwe-based Software Engineering graduate and Creative Developer with a passion for building practical software solutions and interactive digital experiences.
 
-I enjoy building practical software, experimenting with intelligent systems, and creating interactive experiences—from web applications and fraud-analysis tools to games and emerging technologies. I’m interested in contributing to a professional engineering team while continuing to develop ideas into useful independent products.
+I completed my Software Engineering studies and graduated on **10 December 2026**. I also completed my industrial attachment at **Codico Software Solutions** in October 2026, gaining practical exposure to software development and collaborative project environments.
+
+My interests span full-stack development, intelligent systems, fraud detection, game development, and emerging technologies. I enjoy transforming ideas into functional products, solving real-world problems through technology, and exploring innovative approaches to software engineering.
+
+I’m focused on growing as a software engineer, contributing to professional engineering teams, and developing independent technology products.
+
+**Interests:** Software Engineering · Full-Stack Development · Artificial Intelligence · Fraud Detection · Game Development · Creative Technology
 
 ## Selected work
 
